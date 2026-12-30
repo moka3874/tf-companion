@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in TF Companion does not work
+labels: [bug]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: Pixel 9 Pro
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: Android 16
+    validations:
+      required: true
+  - type: input
+    id: manager
+    attributes:
+      label: Root manager and version
+      placeholder: KernelSU Next 3.4.2
+    validations:
+      required: true
+  - type: input
+    id: tf
+    attributes:
+      label: TargetedFix version
+      placeholder: v5 (shadowhook)
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: TF Companion version
+      placeholder: v1.3.3
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      placeholder: What you did, what you expected, what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open WebUI
+        2. Check app X
+        3. ...
+    validations:
+      required: true

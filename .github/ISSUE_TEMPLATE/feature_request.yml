@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an idea for TF Companion
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      placeholder: What is annoying or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Idea
+      placeholder: What would you like instead?
+  - type: input
+    id: manager
+    attributes:
+      label: Root manager
+      placeholder: KernelSU Next 3.4.2

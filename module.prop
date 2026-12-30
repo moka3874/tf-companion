@@ -1,0 +1,6 @@
+id=tf_companion
+name=TF Companion
+version=v1.3.3
+versionCode=11
+author=moka
+description=TargetedFix manager UI: app list with search, per-app profiles (MODEL, FINGERPRINT, props), common fix.prop profile, device library, random identity generator and backup/restore. Requires TargetedFix. Adds its WebUI button to the TargetedFix module card (KernelSU / KernelSU Next).

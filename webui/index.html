@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101214">
+<title>TF Companion</title>
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+
+<header class="head">
+  <div class="head-left">
+    <span class="mark">TF</span>
+    <h1>TF Companion</h1>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-page="apps">Apps</button>
+  <button class="tab" data-page="common">Common profile</button>
+  <button class="tab" data-page="settings">Settings</button>
+</nav>
+
+<main>
+  <section id="page-apps" class="page">
+    <div class="searchbox">
+      <input id="search" type="search" placeholder="Search apps" autocomplete="off" spellcheck="false">
+      <button id="clear-search" class="clear" type="button" hidden>✕</button>
+    </div>
+    <div class="bar">
+      <span id="count" class="count"></span>
+      <button id="sys-toggle" class="chip" type="button" aria-pressed="false">System apps</button>
+    </div>
+    <div id="applist" class="list"></div>
+    <div id="apps-empty" class="empty" hidden></div>
+  </section>
+
+  <section id="page-common" class="page" hidden>
+    <div class="card">
+      <h2>fix.prop</h2>
+      <p class="hint">Used by targeted apps that don't have their own profile.</p>
+      <div id="common-info" class="stat"></div>
+      <div class="row">
+        <button id="edit-common" class="btn primary" type="button">Edit</button>
+        <button id="new-common" class="btn" type="button">New</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-settings" class="page" hidden>
+    <div class="card">
+      <h2>Backup</h2>
+      <p class="hint">Copies the config to /sdcard/Download.</p>
+      <div class="row">
+        <button id="backup-btn" class="btn primary" type="button">Back up</button>
+        <button id="restore-btn" class="btn" type="button">Restore</button>
+      </div>
+      <div id="backup-info" class="stat"></div>
+    </div>
+    <div class="card">
+      <h2>Device library</h2>
+      <p class="hint">Templates offered in the profile editor.</p>
+      <div class="row">
+        <button id="library-btn" class="btn" type="button">Edit</button>
+        <button id="library-reset" class="btn" type="button">Reset</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="overlay" class="overlay" hidden>
+  <div id="modal" class="modal"></div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="app.js?v=8"></script>
+</body>
+</html>
